@@ -1,0 +1,5 @@
+2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987  models/weights/ggml-silero-v6.2.0.bin
+422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898  models/weights/ggml-base-q5_1.bin
+bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517  models/weights/Qwen3.5-0.8B-Q4_K_M.gguf
+4836ba5affcb83c04d08b3e96b6e48ac839947ee3864188739807b68e0e159c6  models/weights/omnivoice-base-Q4_K_M.gguf
+988fc32bc699bce361c44e9af8383be9811960441f293eb5ab4ec6bf6386378d  models/weights/omnivoice-tokenizer-Q4_K_M.gguf

@@ -1,0 +1,26 @@
+name: lingualive_flutter
+description: LinguaLive Community — 100% On-device, Offline-first Real-time AI Interpreter & Conversation Copilot (Flutter)
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.2
+  equatable: ^3.0.0
+  ffi: ^2.2.0
+  lingualive_ffi:
+    path: ../../bindings/dart
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

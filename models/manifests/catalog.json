@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-13",
+  "default_profile": {
+    "vad": "silero-vad-v6.2.0-ggml",
+    "stt": "whisper-base-q5_1",
+    "translation": "hy-mt1.5-1.8b-q4_k_m",
+    "llm": "qwen3.5-0.8b-q4_k_m",
+    "tts_base": "omnivoice-base-q4_k_m",
+    "tts_codec": "omnivoice-tokenizer-q4_k_m"
+  },
+  "models": [
+    {
+      "id": "silero-vad-v6.2.0-ggml",
+      "name": "Silero VAD v6.2.0 (GGML)",
+      "version": "6.2.0",
+      "kind": "vad",
+      "is_default": true,
+      "source_url": "https://huggingface.co/ggml-org/whisper-vad/resolve/main/ggml-silero-v6.2.0.bin",
+      "filename": "ggml-silero-v6.2.0.bin",
+      "format": "ggml",
+      "quantization": "F32",
+      "file_size_bytes": 885000,
+      "sha256": "2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987",
+      "supported_languages": ["multilingual"],
+      "runtime": "whisper.cpp",
+      "supported_platforms": ["ios", "android", "macos", "linux", "windows"],
+      "estimated_memory_mb": 6,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "MIT",
+        "source_repo": "https://github.com/snakers4/silero-vad",
+        "commercial_notes": "MIT licensed."
+      }
+    },
+    {
+      "id": "whisper-base-q5_1",
+      "name": "Whisper Base Multilingual (Q5_1)",
+      "version": "base-q5_1",
+      "kind": "stt",
+      "is_default": true,
+      "source_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base-q5_1.bin",
+      "filename": "ggml-base-q5_1.bin",
+      "format": "ggml",
+      "quantization": "Q5_1",
+      "file_size_bytes": 59707625,
+      "sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+      "supported_languages": ["vi", "en", "ko", "ja", "zh", "fr", "de", "es", "th", "id"],
+      "runtime": "whisper.cpp",
+      "supported_platforms": ["ios", "android", "macos", "linux", "windows"],
+      "estimated_memory_mb": 145,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "MIT",
+        "source_repo": "https://github.com/openai/whisper",
+        "commercial_notes": "MIT licensed."
+      }
+    },
+    {
+      "id": "whisper-base-f16",
+      "name": "Whisper Base Multilingual (F16)",
+      "version": "base-f16",
+      "kind": "stt",
+      "is_default": false,
+      "source_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin",
+      "filename": "ggml-base.bin",
+      "format": "ggml",
+      "quantization": "F16",
+      "file_size_bytes": 147964211,
+      "sha256": "",
+      "supported_languages": ["vi", "en", "ko", "ja", "zh", "fr", "de", "es", "th", "id"],
+      "runtime": "whisper.cpp",
+      "supported_platforms": ["ios", "android", "macos", "linux", "windows"],
+      "estimated_memory_mb": 260,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "MIT",
+        "source_repo": "https://github.com/openai/whisper",
+        "commercial_notes": "MIT licensed."
+      }
+    },
+    {
+      "id": "qwen3.5-0.8b-q4_k_m",
+      "name": "Qwen3.5 0.8B (Q4_K_M)",
+      "version": "3.5-0.8B-Q4_K_M",
+      "kind": "llm",
+      "is_default": true,
+      "source_url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/main/Qwen3.5-0.8B-Q4_K_M.gguf",
+      "filename": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "format": "gguf",
+      "quantization": "Q4_K_M",
+      "file_size_bytes": 532500000,
+      "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+      "supported_languages": ["vi", "en", "ko", "ja", "zh", "fr", "de", "es"],
+      "runtime": "llama.cpp",
+      "supported_platforms": ["ios", "android", "macos", "linux", "windows"],
+      "estimated_memory_mb": 780,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "Apache-2.0",
+        "source_repo": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+        "commercial_notes": "Apache 2.0 base model; verify GGUF quantizer attribution before distribution."
+      }
+    },
+    {
+      "id": "hy-mt1.5-1.8b-q4_k_m",
+      "name": "Tencent HY-MT 1.5 1.8B (Q4_K_M)",
+      "version": "1.5-1.8B-Q4_K_M",
+      "kind": "translation",
+      "is_default": true,
+      "source_url": "https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/resolve/main/HY-MT1.5-1.8B-Q4_K_M.gguf",
+      "filename": "HY-MT1.5-1.8B-Q4_K_M.gguf",
+      "format": "gguf",
+      "quantization": "Q4_K_M",
+      "file_size_bytes": 1133100000,
+      "sha256": "",
+      "supported_languages": ["vi", "en", "ko", "ja", "zh", "fr", "de", "es", "th", "id"],
+      "runtime": "llama.cpp",
+      "supported_platforms": ["ios", "android", "macos", "linux", "windows"],
+      "estimated_memory_mb": 1380,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "Tencent-Hunyuan-Community",
+        "source_repo": "https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF",
+        "commercial_notes": "Review Tencent Hunyuan Community License terms prior to commercial distribution."
+      }
+    },
+    {
+      "id": "m2m100-418m-int8-ct2",
+      "name": "Meta M2M100 418M (INT8 CTranslate2)",
+      "version": "418M-int8",
+      "kind": "translation",
+      "is_default": false,
+      "source_url": "https://huggingface.co/facebook/m2m100_418M",
+      "filename": "m2m100_418m_int8.ct2",
+      "format": "ctranslate2",
+      "quantization": "INT8",
+      "file_size_bytes": 465000000,
+      "sha256": "",
+      "supported_languages": ["vi", "en", "ko", "ja", "zh", "fr", "de", "es"],
+      "runtime": "ctranslate2",
+      "supported_platforms": ["macos", "linux", "windows", "android", "ios"],
+      "estimated_memory_mb": 650,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "MIT",
+        "source_repo": "https://huggingface.co/facebook/m2m100_418M",
+        "commercial_notes": "MIT licensed; requires CTranslate2 conversion via ct2-transformers-converter."
+      }
+    },
+    {
+      "id": "omnivoice-base-q4_k_m",
+      "name": "OmniVoice Base TTS + Voice Clone (Q4_K_M)",
+      "version": "1.0-Q4_K_M",
+      "kind": "tts_base",
+      "is_default": true,
+      "source_url": "https://huggingface.co/Serveurperso/OmniVoice-GGUF/resolve/main/omnivoice-base-Q4_K_M.gguf",
+      "filename": "omnivoice-base-Q4_K_M.gguf",
+      "format": "gguf",
+      "quantization": "Q4_K_M",
+      "file_size_bytes": 407500000,
+      "sha256": "4836ba5affcb83c04d08b3e96b6e48ac839947ee3864188739807b68e0e159c6",
+      "supported_languages": ["vi", "en", "ko", "ja", "zh"],
+      "runtime": "omnivoice.cpp",
+      "supported_platforms": ["ios", "android", "macos", "linux", "windows"],
+      "estimated_memory_mb": 560,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "CC-BY-NC-4.0",
+        "source_repo": "https://github.com/k2-fsa/OmniVoice",
+        "commercial_notes": "Codebase Apache-2.0; pretrained weights carry CC-BY-NC-4.0. Verify licensing before commercial distribution."
+      }
+    },
+    {
+      "id": "omnivoice-tokenizer-q4_k_m",
+      "name": "OmniVoice Audio Tokenizer / Codec (Q4_K_M)",
+      "version": "1.0-Q4_K_M",
+      "kind": "tts_codec",
+      "is_default": true,
+      "source_url": "https://huggingface.co/Serveurperso/OmniVoice-GGUF/resolve/main/omnivoice-tokenizer-Q4_K_M.gguf",
+      "filename": "omnivoice-tokenizer-Q4_K_M.gguf",
+      "format": "gguf",
+      "quantization": "Q4_K_M",
+      "file_size_bytes": 252500000,
+      "sha256": "988fc32bc699bce361c44e9af8383be9811960441f293eb5ab4ec6bf6386378d",
+      "supported_languages": ["multilingual"],
+      "runtime": "omnivoice.cpp",
+      "supported_platforms": ["ios", "android", "macos", "linux", "windows"],
+      "estimated_memory_mb": 340,
+      "measured_memory_mb": {},
+      "license": {
+        "spdx": "CC-BY-NC-4.0",
+        "source_repo": "https://github.com/k2-fsa/OmniVoice",
+        "commercial_notes": "Companion codec weights for OmniVoice."
+      }
+    }
+  ]
+}

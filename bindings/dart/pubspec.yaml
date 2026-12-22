@@ -1,0 +1,10 @@
+name: lingualive_ffi
+description: Stable Dart FFI bindings for LinguaLive Shared C++20 AI Core.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  ffi: ^2.2.0

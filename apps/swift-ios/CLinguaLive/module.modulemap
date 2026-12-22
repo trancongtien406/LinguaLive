@@ -1,0 +1,4 @@
+module CLinguaLive {
+    header "shim.h"
+    export *
+}

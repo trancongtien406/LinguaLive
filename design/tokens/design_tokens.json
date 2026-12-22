@@ -1,0 +1,94 @@
+{
+  "name": "LinguaLive Design Tokens",
+  "version": "1.0.0",
+  "principles": [
+    "Minimal, calm, human-centered",
+    "High contrast readability during live conversation",
+    "Thumb-zone primary controls",
+    "Real tonal surfaces in both Light and Dark mode",
+    "Zero decorative AI gradients or glassmorphism spam"
+  ],
+  "colors": {
+    "light": {
+      "canvas": "#F4F6F7",
+      "surface": "#FFFFFF",
+      "surfaceRaised": "#EDF1F3",
+      "surfaceMuted": "#E4E9EC",
+      "border": "#D7DFE4",
+      "inkPrimary": "#0F172A",
+      "inkSecondary": "#475569",
+      "inkMuted": "#64748B",
+      "accent": "#0F766E",
+      "accentSoft": "#CCFBF1",
+      "accentOn": "#FFFFFF",
+      "listening": "#059669",
+      "listeningSoft": "#D1FAE5",
+      "warning": "#B45309",
+      "warningSoft": "#FEF3C7",
+      "danger": "#B91C1C",
+      "dangerSoft": "#FEE2E2",
+      "aiVoiceBadge": "#0369A1",
+      "aiVoiceBadgeSoft": "#E0F2FE"
+    },
+    "dark": {
+      "canvas": "#0B0F12",
+      "surface": "#13191E",
+      "surfaceRaised": "#1B242B",
+      "surfaceMuted": "#222D36",
+      "border": "#2A3640",
+      "inkPrimary": "#F1F5F9",
+      "inkSecondary": "#CBD5E1",
+      "inkMuted": "#94A3B8",
+      "accent": "#14B8A6",
+      "accentSoft": "#134E4A",
+      "accentOn": "#042F2E",
+      "listening": "#10B981",
+      "listeningSoft": "#064E3B",
+      "warning": "#F59E0B",
+      "warningSoft": "#451A03",
+      "danger": "#F87171",
+      "dangerSoft": "#450A0A",
+      "aiVoiceBadge": "#38BDF8",
+      "aiVoiceBadgeSoft": "#0C4A6E"
+    }
+  },
+  "typography": {
+    "fontFamilyPrimary": {
+      "ios": "SF Pro Text",
+      "android": "Roboto",
+      "fallback": "sans-serif"
+    },
+    "scale": {
+      "display": { "size": 28, "weight": 700, "lineHeight": 34, "tracking": -0.4 },
+      "title": { "size": 20, "weight": 700, "lineHeight": 26, "tracking": -0.2 },
+      "headline": { "size": 17, "weight": 600, "lineHeight": 23, "tracking": -0.1 },
+      "body": { "size": 16, "weight": 400, "lineHeight": 24, "tracking": 0.0 },
+      "transcript": { "size": 19, "weight": 500, "lineHeight": 27, "tracking": -0.1 },
+      "translation": { "size": 21, "weight": 600, "lineHeight": 29, "tracking": -0.15 },
+      "caption": { "size": 13, "weight": 500, "lineHeight": 18, "tracking": 0.1 },
+      "micro": { "size": 11, "weight": 600, "lineHeight": 14, "tracking": 0.3 }
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32
+  },
+  "radii": {
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 22,
+    "pill": 999
+  },
+  "touchTargetMinPt": 44,
+  "motion": {
+    "fastMs": 150,
+    "standardMs": 220,
+    "sheetMs": 280,
+    "respectReduceMotion": true
+  }
+}
